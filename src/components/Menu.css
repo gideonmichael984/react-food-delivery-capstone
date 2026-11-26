@@ -1,0 +1,52 @@
+.menu {
+  padding: var(--space-6) 0;
+}
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* phone: two cards per row */
+  gap: var(--space-2);
+}
+
+@media (min-width: 769px) {
+  .menu-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+@media (min-width: 1000px) {
+  .menu-grid {
+    grid-template-columns: repeat(4, 1fr); /* matches the design */
+  }
+}
+.food-card {
+  background: var(--color-white);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: var(--space-2);
+  text-align: center;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.food-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-card-raised);
+}
+.food-card-img{
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: fill;
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-2);
+}
+.food-card h3{
+    font-size: var(--fs-body-md);
+    line-height: var(--lh-body-md);
+}
+.food-card p{
+    font-size: var(--fs-body-sm);
+}
+.food-card-price{
+    font-weight: var(--fw-bold);
+    margin: var(--space-2) 0;
+
+}

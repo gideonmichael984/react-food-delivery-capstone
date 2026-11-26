@@ -27,7 +27,7 @@ const Services = () => {
     <section id="services" className="services">
       <div className="container">
         <p className="section-label">What we serve</p>
-        <h3 className="section-title">Your Favourite Food Delivery Partner</h3>
+        <h2 className="section-title">Your Favourite Food Delivery Partner</h2>
 
         <div className="services-grid">
           {services.map((service) => (
