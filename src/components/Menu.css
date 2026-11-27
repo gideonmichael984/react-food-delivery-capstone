@@ -6,6 +6,37 @@
   grid-template-columns: repeat(2, 1fr); /* phone: two cards per row */
   gap: var(--space-2);
 }
+.category-bar {
+  display: flex;
+  gap: var(--space-2);
+  overflow-x: auto;           /* on phones, the bar scrolls sideways */
+  padding: var(--space-1);    /* room so the shadows aren't clipped */
+  margin-bottom: var(--space-4);
+}
+.category-btn{
+  flex-shrink: 0;
+  padding: 8px 20px;
+  background: var(--color-white);
+  border: none;
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-card);
+  font-weight: var(--fw-bold);
+  cursor: pointer;
+  transition: background-color 0.2 ease, color 0.2s ease;
+}
+.category-btn:hover,
+.category-btn:focus-visible{
+  color: var(--color-primary);
+}
+.category-btn.active{
+  background: var(--color-primary);
+  color: var(--color-white)
+}
+.show-more {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-4);
+}
 
 @media (min-width: 769px) {
   .menu-grid {

@@ -30,7 +30,7 @@ export const foods = [
     name: "Margherita Pizza",
     weight: "450 g",
     price: 6.5,
-    category: "Pizza",
+    category: "Pizza & Pasta",
     image: "https://www.cookingclassy.com/wp-content/uploads/2017/08/margherita-pizza-9.jpg",
   },
   {
@@ -38,7 +38,7 @@ export const foods = [
     name: "Pepperoni Pizza",
     weight: "480 g",
     price: 7.0,
-    category: "Pizza",
+    category: "Pizza & Pasta",
     image: "https://myawesomerecipes.com/wp-content/uploads/2025/09/pepperoni-pizza-before_faq.png",
   },
   {
@@ -46,7 +46,7 @@ export const foods = [
     name: "Chicken Shawarma Wrap",
     weight: "220 g",
     price: 3.8,
-    category: "Shawarma",
+    category: "Chicken",
     image: "https://i.pinimg.com/originals/45/5b/d8/455bd8478fd92776ab87b70bccce7e85.jpg",
   },
   {
@@ -62,7 +62,7 @@ export const foods = [
     name: "Jollof Rice & Chicken",
     weight: "500 g",
     price: 5.0,
-    category: "Rice",
+    category: "Rice & Grill",
     image: "https://cookingbit.com/wp-content/uploads/2025/12/hgcn7vyhw2q8h7azxckj.webp",
   },
   {
@@ -70,7 +70,7 @@ export const foods = [
     name: "Shrimp Fried Rice",
     weight: "450 g",
     price: 5.5,
-    category: "Rice",
+    category: "Rice & Grill",
     image: "https://www.pleasecook.com/wp-content/uploads/2026/08/shrimp-fried-rice-recipe-zoom-1-j11fp.webp",
   },
   {
@@ -78,7 +78,7 @@ export const foods = [
     name: "Spaghetti Bolognese",
     weight: "400 g",
     price: 4.8,
-    category: "Pasta",
+    category: "Pizza & Pasta",
     image: "https://moderncrumb.com/wp-content/uploads/2020/10/bolognese-pasta-10.jpg",
   },
   {
@@ -102,7 +102,7 @@ export const foods = [
     name: "Grilled Fish Fillet",
     weight: "230 g",
     price: 5.8,
-    category: "Seafood",
+    category: "Rice & Grill",
     image: "https://grantrecipes.com/wp-content/uploads/2024/12/Firefly-A-grilled-fish-fillet-on-a-white-plate-garnished-with-lemon-slices-fresh-parsley-and-pap.jpg",
   },
   {
@@ -110,7 +110,7 @@ export const foods = [
     name: "Beef Suya Skewers",
     weight: "260 g",
     price: 4.0,
-    category: "Grill",
+    category: "Rice & Grill",
     image: "https://www.tasteofhome.com/wp-content/uploads/2025/07/Beef-Suya_EXPS_TOHcom25_89779_DR_06_24_02b.jpg?fit=750%2C750",
   },
   {
@@ -118,7 +118,7 @@ export const foods = [
     name: "Honey Pancakes",
     weight: "210 g",
     price: 2.9,
-    category: "Breakfast",
+    category: "Snacks",
     image: "https://cdn.faire.com/fastly/10bafbd396eda19486ed79a3a1b0f9e1e5df16dda6bb9ed983d1d5fd91611851.jpeg?bg-color=FFFFFF&dpr=1&fit=crop&format=jpg&height=720&width=720",
   },
   {
@@ -126,7 +126,7 @@ export const foods = [
     name: "Classic Club Sandwich",
     weight: "240 g",
     price: 3.6,
-    category: "Sandwich",
+    category: "Snacks",
     image: "https://vibendine.shop/uploads/products/5625c5dbef39688490126aba.png",
   },
   {
@@ -134,7 +134,7 @@ export const foods = [
     name: "Chicken Alfredo Pasta",
     weight: "420 g",
     price: 5.2,
-    category: "Pasta",
+    category: "Pizza & Pasta",
     image: "https://flavorecipe.com/wp-content/uploads/2025/02/Image_1-24.png",
   },
   {
@@ -142,7 +142,7 @@ export const foods = [
     name: "Beef Tacos (3pcs)",
     weight: "270 g",
     price: 4.4,
-    category: "Tacos",
+    category: "Snacks",
     image: "https://i.pinimg.com/originals/2f/45/2b/2f452ba4ffe1cc63d30a38be7404ca55.webp",
   },
   {
@@ -150,7 +150,7 @@ export const foods = [
     name: "Fresh Garden Salad",
     weight: "300 g",
     price: 3.4,
-    category: "Salad",
+    category: "Snacks",
     image: "https://images.squarespace-cdn.com/content/v1/601083a03e98e712a8b8d8c5/1619118598319-XCN6DLPNTB2TWO6SZ00J/de282-salad.jpg?format=1000w",
   },
   {
@@ -158,7 +158,7 @@ export const foods = [
     name: "Chocolate Milkshake",
     weight: "350 ml",
     price: 2.7,
-    category: "Drinks",
+    category: "Snacks",
     image: "https://s3media.amwcdn.com/content/730106/conversions/f3f9d11ac2-attachments-webp.webp",
   },
 ];
