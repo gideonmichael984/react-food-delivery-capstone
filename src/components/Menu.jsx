@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { foods } from "../data/foods";
+import { foods } from "../data/foods.js";
 import FoodCard from "./FoodCard";
 import "./Menu.css";
 
@@ -8,7 +8,7 @@ const categories = ["All", ...new Set(foods.map((food) => food.category))];
 const INITIAL_COUNT = 8;
 const LOAD_STEP = 4;
 
-const Menu = () => {
+const Menu = ({ cartItems, onAdd, onIncrease, onDecrease }) => {
   const [activeCategory, setActiveCategory] = useState("All");
 
   const filteredFoods =
@@ -27,7 +27,7 @@ const Menu = () => {
     setActiveCategory(category);
     // set the visible count back to its starting value
 
-    setVisibleCount(INITIAL_COUNT)
+    setVisibleCount(INITIAL_COUNT);
   };
 
   return (
@@ -51,9 +51,21 @@ const Menu = () => {
         </div>
 
         <div className="menu-grid">
-          {visibleFoods.map((food) => (
-            <FoodCard key={food.id} food={food} />
-          ))}
+          {visibleFoods.map((food) => {
+            const cartItem = cartItems.find((item) => item.id === food.id);
+            const quantity = cartItem ? cartItem.quantity : 0;
+
+            return (
+              <FoodCard
+                key={food.id}
+                food={food}
+                quantity={quantity}
+                onAdd={onAdd}
+                onIncrease={onIncrease}
+                onDecrease={onDecrease}
+              />
+            );
+          })}
         </div>
 
         {visibleCount < filteredFoods.length && (

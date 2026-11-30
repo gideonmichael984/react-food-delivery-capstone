@@ -1,13 +1,14 @@
+import { FiShoppingCart, FiPlus, FiMinus } from "react-icons/fi";
 import "./Menu.css";
 
-const FoodCart = ({ food }) => {
+const FoodCard = ({ food, quantity, onAdd, onIncrease, onDecrease }) => {
   return (
-    <article className="food-card">
+    <article className={`food-card ${quantity > 0 ? "in-cart" : ""}`}>
       <img
         src={food.image}
         alt={food.name}
-        loading="lazy"
         className="food-card-img"
+        loading="lazy"
         onError={(e) => {
           e.target.src =
             "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80";
@@ -15,9 +16,29 @@ const FoodCart = ({ food }) => {
       />
       <h3>{food.name}</h3>
       <p>{food.weight}</p>
-      <p className="food-card-price">${food.price.toFixed(2)}</p>
+      <p>${food.price.toFixed(2)}</p>
+
+      {quantity === 0 ? (
+        <button className="btn btn-primary" onClick={() => onAdd(food.id)}>
+          <FiShoppingCart /> Add to Cart
+        </button>
+      ) : (
+        <div className="qty-controls">
+          <button
+            aria-label="Decrease quantity"
+            onClick={() => onDecrease(food.id)}>
+            <FiMinus />
+          </button>
+          <span>{quantity}</span>
+          <button
+            aria-label="Increase quantity"
+            onClick={() => onIncrease(food.id)}>
+            <FiPlus />
+          </button>
+        </div>
+      )}
     </article>
   );
 };
 
-export default FoodCart;
+export default FoodCard;

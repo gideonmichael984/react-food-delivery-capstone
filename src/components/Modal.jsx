@@ -47,3 +47,9 @@ const Modal = ({ title, onClose, children }) => {
 };
 
 export default Modal;
+
+
+
+
+
+

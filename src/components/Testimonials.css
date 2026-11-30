@@ -1,0 +1,110 @@
+
+.testimonials{
+    padding: var(--space-6) 0;
+    text-align: center;
+}
+.testimonials-title {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+}
+
+.testimonials-title::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 4px;
+  background: var(--color-primary);
+  border-radius: var(--radius-pill);
+  margin: var(--space-1) auto 0;
+}
+
+.testimonial-intro {
+  max-width: 600px;
+  margin: var(--space-2) auto var(--space-5);
+}
+.testimonial-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.arrow-btn{
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #d9d9d9;
+    font-size: var(--fs-h3);
+    display: flex;
+    flex-shrink: 0;
+}
+.arrow-btn:hover,
+.arrow-btn:focus-visible {
+  color: var(--color-primary);
+}
+.testimonial-card{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    background: var(--color-white);
+    border-radius: 32px;
+    box-shadow: var(--shadow-card);
+    padding: var(--space-4) var(--space-3);
+}
+.testimonial-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.testimonial-name{
+    color: var(--color-primary);
+    font-weight: var(--fw-bold);
+    font-size: var(--fs-body-lg);
+    margin-top: var(--space-2);
+}
+.testimonial-location{
+    font-size: var(--fs-caption);
+}
+
+
+.testimonial-dots {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1px;
+  margin-top: var(--space-3);
+}
+
+.dot {
+  width: 20px;
+  height: 20px;
+  padding: 6px;                 /* makes the tappable area bigger than the dot */
+  background-color: #d9d9d9;    /* the dot's colour (a light gray) */
+  background-clip: content-box; /* paints the colour only inside the padding */
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dot.active {
+  background: var(--color-primary);
+  width: 30px;
+  height: 5px;
+  border-radius: var(--radius-pill);
+  transition: width 0.4 ease;
+}
+@media (min-width: 769px) {
+  .testimonial-card {
+    flex-direction: row;         /* photo left, text right */
+    text-align: left;
+    padding: var(--space-5);
+  }
+
+  .testimonial-card img {
+    width: 140px;
+    height: 140px;
+  }
+}

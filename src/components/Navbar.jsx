@@ -1,7 +1,14 @@
 import { useState } from "react";
-import { FiArrowRight, FiMenu, FiSearch, FiShoppingCart, FiX } from "react-icons/fi";
+import {
+  FiArrowRight,
+  FiMenu,
+  FiSearch,
+  FiShoppingCart,
+  FiX,
+} from "react-icons/fi";
 import { Link } from "react-router-dom";
 import "./Navbar.css";
+import CartIcon from "./CartIcon";
 
 const Navbar = ({ cartCount }) => {
   const [isOpen, setIsOpen] = useState(false);
@@ -13,9 +20,19 @@ const Navbar = ({ cartCount }) => {
           <Link to="/" className="navbar-logo">
             F<span>OO</span>D
           </Link>
-          <button className="navbar-toggle" aria-label="Toggle menu" aria-expanded={isOpen} onClick={() => setIsOpen(!isOpen)}>
-            {isOpen ? <FiX /> : <FiMenu /> }
-          </button>
+          <div className="navbar-mobile-actions">
+            <button aria-label="Search">
+              <FiSearch />
+            </button>
+            <CartIcon count={cartCount} />
+            <button
+              className="navbar-toggle"
+              aria-label="Toggle menu"
+              aria-expanded={isOpen}
+              onClick={() => setIsOpen(!isOpen)}>
+              {isOpen ? <FiX /> : <FiMenu />}
+            </button>
+          </div>
           <div className={`navbar-menu ${isOpen ? "open" : ""}`}>
             <ul className="navbar-links">
               <li>
@@ -36,17 +53,14 @@ const Navbar = ({ cartCount }) => {
               <button aria-label="Search">
                 <FiSearch />
               </button>
-              <div className="navbar-cart">
-                <FiShoppingCart />
-                {cartCount > 0 && <span>{cartCount}</span>}
-              </div>
+              <CartIcon count={cartCount} />
               <Link to="/login" className="btn btn-outline">
                 Login
               </Link>
               <Link to="/signup" className="btn btn-primary">
-                Sign up{" "}
+                Sign up
                 <span>
-                  <FiArrowRight />{" "}
+                  <FiArrowRight />
                 </span>
               </Link>
             </div>

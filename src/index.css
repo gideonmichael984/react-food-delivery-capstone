@@ -50,6 +50,7 @@
 --shadow-card-raised: 0 16px 40px rgba(4, 9, 33, 0.15);
 
   --container-width: 1200px;
+  --navbar-height: 80px;
 }
 
 *,
@@ -59,7 +60,10 @@
   margin: 0;
   padding: 0;
 }
-
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--navbar-height);
+}
 body {
   font-family: var(--font-main);
   font-size: var(--fs-body-md);

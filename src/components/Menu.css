@@ -37,6 +37,28 @@
   justify-content: center;
   margin-top: var(--space-4);
 }
+.food-card.in-cart{
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+.qty-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+.qty-controls button{
+  width: 32px;
+  height: 32px;
+  background: var(--color-white);
+  color: var(--color-primary);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
 
 @media (min-width: 769px) {
   .menu-grid {
