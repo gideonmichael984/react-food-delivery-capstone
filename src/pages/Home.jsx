@@ -4,6 +4,7 @@ import Menu from "../components/Menu";
 import Navbar from "../components/Navbar";
 import Services from "../components/Services";
 import Testimonials from "../components/Testimonials";
+import AppPromotion from "../components/AppPromotion";
 
 const Home = () => {
   const [cartItems, setCartItems] = useState([]);
@@ -46,6 +47,7 @@ const Home = () => {
         onDecrease={decreaseQuantity}
       />
       <Testimonials />
+      <AppPromotion />
     </>
   );
 };
