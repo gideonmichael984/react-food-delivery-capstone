@@ -2,8 +2,25 @@ import { useState } from "react";
 import { foods } from "../data/foods.js";
 import FoodCard from "./FoodCard";
 import "./Menu.css";
+import {
+  FaBorderAll,
+  FaCookieBite,
+  FaDrumstickBite,
+  FaHamburger,
+  FaPizzaSlice,
+  FaUtensils,
+} from "react-icons/fa";
+import { FiSliders } from "react-icons/fi";
 
 const categories = ["All", ...new Set(foods.map((food) => food.category))];
+const categoryIcons = {
+  All: FaBorderAll,
+  Burger: FaHamburger,
+  "Pizza & Pasta": FaPizzaSlice,
+  Chicken: FaDrumstickBite,
+  "Rice & Grill": FaUtensils,
+  Snacks: FaCookieBite,
+};
 
 const INITIAL_COUNT = 8;
 const LOAD_STEP = 4;
@@ -39,15 +56,24 @@ const Menu = ({ cartItems, onAdd, onIncrease, onDecrease }) => {
         </h2>
 
         <div className="category-bar">
-          {categories.map((category) => (
-            <button
-              key={category}
-              className={`category-btn ${activeCategory === category ? "active" : ""}`}
-              aria-pressed={activeCategory === category}
-              onClick={() => handleCategoryChange(category)}>
-              {category}
-            </button>
-          ))}
+          <span className="category-filter-icon" aria-hidden="true">
+            <FiSliders />
+          </span>
+
+          {categories.map((category) => {
+            const Icon = categoryIcons[category] || FaUtensils;
+
+            return (
+              <button
+                key={category}
+                className={`category-btn ${activeCategory === category ? "active" : ""}`}
+                aria-pressed={activeCategory === category}
+                onClick={() => handleCategoryChange(category)}>
+                <Icon aria-hidden="true" />
+                {category}
+              </button>
+            );
+          })}
         </div>
 
         <div className="menu-grid">

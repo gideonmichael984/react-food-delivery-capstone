@@ -10,8 +10,8 @@ const FoodCard = ({ food, quantity, onAdd, onIncrease, onDecrease }) => {
         className="food-card-img"
         loading="lazy"
         onError={(e) => {
-          e.target.src =
-            "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80";
+          e.currentTarget.onerror = null;
+          e.currentTarget.src = "/images/food.png"; // fallback image
         }}
       />
       <h3>{food.name}</h3>
