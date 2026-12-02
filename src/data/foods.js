@@ -63,9 +63,9 @@ export const foods = [
     weight: "500 g",
     price: 5.0,
     category: "Rice & Grill",
-    image: "https://cookingbit.com/wp-content/uploads/2025/12/hgcn7vyhw2q8h7azxckj.webp",
+    image: "https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80&auto=format&fit=crop",
   },
-  {
+  { 
     id: 9,
     name: "Shrimp Fried Rice",
     weight: "450 g",
@@ -87,7 +87,7 @@ export const foods = [
     weight: "250 g",
     price: 3.0,
     category: "Snacks",
-    image: "https://zoezests.com/assets/images/1768696180429-vzbfqzlt.jpg",
+    image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=80",
   },
   {
     id: 12,
@@ -111,7 +111,7 @@ export const foods = [
     weight: "260 g",
     price: 4.0,
     category: "Rice & Grill",
-    image: "https://www.tasteofhome.com/wp-content/uploads/2025/07/Beef-Suya_EXPS_TOHcom25_89779_DR_06_24_02b.jpg?fit=750%2C750",
+    image: "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=800&q=80&auto=format&fit=crop",
   },
   {
     id: 15,
