@@ -5,6 +5,7 @@ import Navbar from "../components/Navbar";
 import Services from "../components/Services";
 import Testimonials from "../components/Testimonials";
 import AppPromotion from "../components/AppPromotion";
+import Footer from "../components/Footer";
 
 const Home = () => {
   const [cartItems, setCartItems] = useState([]);
@@ -48,6 +49,7 @@ const Home = () => {
       />
       <Testimonials />
       <AppPromotion />
+      <Footer />
     </>
   );
 };

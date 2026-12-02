@@ -1,0 +1,197 @@
+/* Social buttons */
+.social-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.social-btn {
+  flex: 1 1 180px;              /* two per row if they fit, otherwise stacked */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  padding: 12px var(--space-2);
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: var(--fs-body-sm);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.social-btn svg {
+  font-size: 24px;              /* sizes the logo */
+}
+
+.social-btn:hover,
+.social-btn:focus-visible {
+  border-color: var(--color-primary);
+  background: var(--color-primary-light);
+}
+
+.social-message {
+  margin-top: var(--space-2);
+  font-size: var(--fs-body-sm);
+  color: var(--color-text-muted);
+}
+
+/* The "Or Use Your Email" line */
+.divider {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin: var(--space-3) 0;
+  font-size: var(--fs-body-sm);
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--color-text);
+}
+
+/* Form fields */
+.form-field {
+  margin-bottom: var(--space-3);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--space-1);
+  /* color: var(--color-text-muted) */
+  color: var(--color-text-muted);
+}
+
+.form-input {
+  width: 100%;
+  padding: 14px var(--space-2);
+  /* background: var(--color-primary-light) */
+  background: var(--color-primary-light);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-input:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.form-input.has-error {
+  border-color: var(--color-danger);
+}
+
+.form-error {
+  margin-top: var(--space-1);
+  font-size: var(--fs-body-sm);
+  color: var(--color-danger);
+}
+
+/* The eye button */
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper .form-input {
+  padding-right: 52px;          /* keeps the text from running under the eye */
+}
+
+.password-toggle {
+  position: absolute;
+  top: 50%;
+  right: var(--space-2);
+  transform: translateY(-50%);  /* centres it vertically */
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  color: var(--color-text-muted);
+}
+
+.password-toggle:hover,
+.password-toggle:focus-visible {
+  color: var(--color-primary);
+}
+.terms {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-1);
+  font-size: var(--fs-body-sm);
+  cursor: pointer;
+}
+
+.terms input {
+  accent-color: var(--color-primary);   /* turns the tick red */
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.terms-link {
+  text-decoration: underline;
+}
+
+.form-success {
+  margin-bottom: var(--space-2);
+  color: var(--color-success-text);
+  font-weight: var(--fw-bold);
+}
+
+.auth-submit {
+  width: 100%;
+  border-radius: 8px;                   /* the design's button is only slightly rounded */
+}
+
+.auth-submit:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-switch {
+  margin-top: var(--space-3);
+  color: var(--color-text-muted);
+}
+
+.auth-switch a {
+  font-weight: var(--fw-bold);
+  color: var(--color-text);
+}
+
+.auth-switch a:hover,
+.auth-switch a:focus-visible {
+  color: var(--color-primary);
+}
+.auth-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  flex-wrap: wrap;                    /* stacks on very narrow phones */
+  margin-bottom: var(--space-3);
+}
+
+.link-button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  font-size: var(--fs-body-sm);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.link-button:hover,
+.link-button:focus-visible {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+.forgot-message {
+  margin-bottom: var(--space-2);
+  font-size: var(--fs-body-sm);
+  color: var(--color-text-muted);
+}

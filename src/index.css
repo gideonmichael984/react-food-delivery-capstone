@@ -9,6 +9,9 @@
   --color-text: #040921;
   --color-primary-dark: #c9301f;
   --color-primary-light: #fdeceb;
+  --color-text-muted: #5b6070;
+  --color-success-text: #178a2a;
+  --color-border: #e5e7eb;
 
   /* Font Families */
   --font-main: "Open Sans", sans-serif;
@@ -47,7 +50,7 @@
   --radius-pill: 30px;
 
   --shadow-card: 0 4px 20px rgba(4, 9, 33, 0.08);
---shadow-card-raised: 0 16px 40px rgba(4, 9, 33, 0.15);
+  --shadow-card-raised: 0 16px 40px rgba(4, 9, 33, 0.15);
 
   --container-width: 1200px;
   --navbar-height: 80px;
